@@ -1,228 +1,252 @@
-<!-- ============================================================ -->
-<!--  Replace YOUR_GITHUB_USERNAME below with your GitHub username  -->
-<!-- ============================================================ -->
+<a id="top"></a>
 
+<!-- ==================== TOP NAVIGATION BAR ==================== -->
 <div align="center">
+  <p>
+    <a href="#about-me"><img src="https://img.shields.io/badge/About-0F172A?style=for-the-badge&amp;logo=readme&amp;logoColor=38BDF8" alt="About"/></a>
+    <a href="#core-focus"><img src="https://img.shields.io/badge/AI_%26_ML-0F172A?style=for-the-badge&amp;logo=openai&amp;logoColor=38BDF8" alt="AI and ML"/></a>
+    <a href="#technical-toolkit"><img src="https://img.shields.io/badge/Toolkit-0F172A?style=for-the-badge&amp;logo=stacks&amp;logoColor=38BDF8" alt="Toolkit"/></a>
+    <a href="#education-and-dsa"><img src="https://img.shields.io/badge/Education_%26_DSA-0F172A?style=for-the-badge&amp;logo=leetcode&amp;logoColor=38BDF8" alt="Education and DSA"/></a>
+    <a href="#live-analytics"><img src="https://img.shields.io/badge/Analytics-0F172A?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" alt="Analytics"/></a>
+  </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Atanu%20Pramanik&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ML%20%7C%20Deep%20Learning%20%7C%20Agentic%20AI%20%7C%20Software%20Engineering&descSize=18&descAlignY=60" width="100%"/>
+  <!-- ==================== HERO BANNER ==================== -->
+  <a href="https://github.com/atanu-pramanik-07">
+    <img src="./assets/profile-banner.gif" width="900" alt="Atanu Pramanik · Applied AI and Machine Learning · Animated network of connected nodes"/>
+  </a>
 
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="38" alt="wave"/>
+  <br/><br/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Atanu+%F0%9F%91%8B;B.Tech+AI+%26+ML+Student+%F0%9F%8E%93;Building+Agentic+AI+Systems+%F0%9F%A4%96;LangGraph+%7C+RAG+%7C+Deep+Learning+%F0%9F%A7%A0;Open+to+Entry-Level+ML+%2F+SWE+Roles+%F0%9F%9A%80" alt="Typing SVG"/>
-</a>
+  <!-- ==================== ANIMATED TYPING SUBTITLE ==================== -->
+  <a href="https://github.com/atanu-pramanik-07">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;multiline=false&amp;repeat=true&amp;width=780&amp;height=45&amp;lines=Hi%2C+I'm+Atanu+Pramanik+%E2%80%94+AI+%26+ML+Undergraduate;Building+Agentic+AI+with+LangGraph+%26+RAG;End-to-End+ML+Systems+%C2%B7+FastAPI+%C2%B7+Docker+%C2%B7+MLOps;100%2B+DSA+Problems+Solved+on+LeetCode" alt="Animated Typing Headline"/>
+  </a>
 
-<br/>
+  <p>
+    <img src="https://img.shields.io/badge/Status-Open_to_Entry--Level_ML_%26_SWE_Roles-06B6D4?style=flat-square" alt="Open to Work"/>
+    <img src="https://img.shields.io/badge/Location-West_Bengal%2C_India-1E293B?style=flat-square&amp;logo=googlemaps&amp;logoColor=38BDF8" alt="Location"/>
+  </p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile+Views&color=00b4d8&style=for-the-badge)
-![Location](https://img.shields.io/badge/📍_West_Bengal,_India-203a43?style=for-the-badge)
-![Status](https://img.shields.io/badge/Open_to_Work-00c853?style=for-the-badge&logo=target&logoColor=white)
-
-<br/>
-
-<a href="https://linkedin.com/in/atanu-pramanik-9173762b2"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:pramanikatanu2004@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://leetcode.com/u/4l8gUSl9uj"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-
+  <!-- ==================== SOCIAL & CTA BUTTONS ==================== -->
+  <p>
+    <a href="https://www.linkedin.com/in/atanu-pramanik-9173762b2/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn"/></a>
+    <a href="https://leetcode.com/u/4l8gUSl9uj/"><img src="https://img.shields.io/badge/LeetCode-1E293B?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116" alt="Visit my LeetCode profile"/></a>
+    <a href="mailto:pramanikatanu2004@gmail.com"><img src="https://img.shields.io/badge/Email_Me-0E7490?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me"/></a>
+    <img src="https://komarev.com/ghpvc/?username=atanu-pramanik-07&amp;label=PROFILE+VIEWS&amp;color=06B6D4&amp;style=for-the-badge" alt="Profile Views"/>
+  </p>
 </div>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated divider"/>
+</p>
 
-## 👨‍💻 About Me
+<!-- ==================== ABOUT ME (2-COLUMN LAYOUT) ==================== -->
+<a id="about-me"></a>
+<h2 align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" width="26" height="26" alt="Sparkles"/>
+  About Me
+</h2>
 
-<table>
-<tr>
-<td width="62%" valign="top">
-
-```python
-class Atanu:
-    def __init__(self):
-        self.role      = "AI & ML Engineer in the making"
-        self.education = "B.Tech AI & ML (2023 – 2027)"
-        self.location  = "West Bengal, India 🇮🇳"
-        self.focus     = ["Agentic AI", "LangGraph", "RAG",
-                          "Deep Learning", "Computer Vision"]
-        self.mindset   = "Learn fast. Ship real systems."
-
-    def currently_mastering(self):
-        return "LangGraph • Agentic AI • RAG"
-
-    def looking_for(self):
-        return "Entry-level ML / Software Engineering role"
-```
-
-</td>
-<td width="38%" align="center" valign="middle">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="coding"/>
-
-</td>
-</tr>
+<table width="100%">
+  <tr>
+    <td width="60%" valign="top">
+      <h3>Bridging Applied ML &amp; Production Engineering</h3>
+      <p>
+        I'm a <strong>B.Tech Artificial Intelligence &amp; Machine Learning</strong> student based in West Bengal, India.
+        I work across the end-to-end ML lifecycle — from training and evaluating models in <strong>Python</strong>
+        to serving reliable APIs with <strong>FastAPI</strong>, <strong>Docker</strong>, and <strong>MLOps</strong> tracking.
+      </p>
+      <p>
+        Recently, I've expanded my focus into modern LLM engineering, mastering
+        <strong>LangGraph</strong>, <strong>Agentic AI</strong>, and
+        <strong>Retrieval-Augmented Generation (RAG)</strong> to design grounded, tool-using AI systems.
+      </p>
+      <p>
+        Currently seeking entry-level opportunities in <strong>Machine Learning</strong> and
+        <strong>Software Engineering</strong>.
+      </p>
+    </td>
+    <td width="40%" valign="top">
+      <h3>At a Glance</h3>
+      <ul>
+        <li><strong>Role Focus:</strong> ML Engineer / Software Engineer</li>
+        <li><strong>New Mastery:</strong> LangGraph · Agentic AI · RAG</li>
+        <li><strong>Core Stack:</strong> Python · PyTorch · TensorFlow · FastAPI</li>
+        <li><strong>MLOps:</strong> Docker · MLflow · DVC · AWS</li>
+        <li><strong>Problem Solving:</strong> 100+ DSA on LeetCode</li>
+      </ul>
+    </td>
+  </tr>
 </table>
 
-I'm a **B.Tech AI & ML student** who enjoys turning machine learning ideas into end-to-end, production-minded systems — from data and modeling to APIs, containers, and experiment tracking. Lately I've been diving deep into **agentic AI**, building LLM workflows with **LangGraph** and grounding them with **Retrieval-Augmented Generation (RAG)**.
-
----
-
-## 🔭 What I'm Up To
-
-| | |
-|---|---|
-| 🤖 **Mastering** | Agentic AI · LangGraph · RAG |
-| 🧠 **Strong in** | Machine Learning · Deep Learning · Computer Vision |
-| ⚙️ **Engineering** | FastAPI · Docker · MLOps (MLflow, DVC) |
-| 🧩 **Practicing** | 100+ DSA problems solved on LeetCode |
-| 🎯 **Goal** | Entry-level ML / Software Engineering role |
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### 🤖 Agentic AI & LLM Applications
-<p>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/Agentic_AI-7B2FF7?style=for-the-badge&logo=robotframework&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-FF6B6B?style=for-the-badge&logo=databricks&logoColor=white"/>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated divider"/>
 </p>
 
-### 💻 Languages
-<p>
-<img src="https://skillicons.dev/icons?i=py,cpp,postgres&theme=dark" />
+<!-- ==================== CORE AI & ML FOCUS (3-COLUMN CARDS) ==================== -->
+<a id="core-focus"></a>
+<h2 align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="26" height="26" alt="Rocket"/>
+  Core AI &amp; ML Focus
+</h2>
+
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>🤖 Agentic AI</h3>
+      <p>
+        <img src="https://img.shields.io/badge/LangGraph-0F172A?style=flat-square&amp;logo=langchain&amp;logoColor=38BDF8" alt="LangGraph"/>
+        <img src="https://img.shields.io/badge/Agentic_AI-0E7490?style=flat-square" alt="Agentic AI"/>
+      </p>
+      <p>Designing stateful multi-step agent graphs, tool-calling loops, and autonomous reasoning workflows.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>🔎 RAG Systems</h3>
+      <p>
+        <img src="https://img.shields.io/badge/RAG-0F172A?style=flat-square&amp;logo=databricks&amp;logoColor=38BDF8" alt="RAG"/>
+        <img src="https://img.shields.io/badge/Retrieval-1E3A8A?style=flat-square" alt="Retrieval"/>
+      </p>
+      <p>Building Retrieval-Augmented Generation pipelines for accurate document retrieval and context-grounded outputs.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>🧠 Applied ML &amp; DL</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Deep_Learning-3F2430?style=flat-square&amp;logo=pytorch&amp;logoColor=FF765E" alt="Deep Learning"/>
+        <img src="https://img.shields.io/badge/CV-1E293B?style=flat-square" alt="Computer Vision"/>
+      </p>
+      <p>Training and tuning Machine Learning, Deep Learning, and Computer Vision models with rigorous cross-validation.</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated divider"/>
 </p>
-<sub>Python · C++ · SQL</sub>
 
-### 🧠 Machine Learning & Deep Learning
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" />
+<!-- ==================== TECHNICAL TOOLKIT ==================== -->
+<a id="technical-toolkit"></a>
+<h2 align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="26" height="26" alt="Gear"/>
+  Technical Toolkit
+</h2>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,cpp,pytorch,tensorflow,sklearn,fastapi,docker,postgres,aws,git&amp;theme=dark&amp;perline=10" alt="Core Tech Stack Icons"/>
+  </a>
 </p>
-<img src="https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge&logo=xgboost&logoColor=white"/>
-<img src="https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hyperparameter_Tuning-F7931E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Cross_Validation-009688?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Model_Deployment-0db7ed?style=for-the-badge"/>
 
-### ⚙️ MLOps, Backend & Cloud
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,aws&theme=dark" />
-</p>
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white"/>
-<img src="https://img.shields.io/badge/DagsHub-FF6C37?style=for-the-badge"/>
-
-### 🗄️ Data & Computer Science
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,python&theme=dark" />
-</p>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Data_Structures-FF5722?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Algorithms-E91E63?style=for-the-badge"/>
-
-</div>
-
----
-
-## 📊 Skill Snapshot
+<br/>
 
 <details open>
-<summary><b>🔽 Click to expand / collapse skill categories</b></summary>
-<br/>
+  <summary><strong>🤖 Agentic AI &amp; LLM Systems</strong></summary>
+  <br/>
+  <p>
+    <img src="https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&amp;logo=langchain&amp;logoColor=38BDF8" alt="LangGraph"/>
+    <img src="https://img.shields.io/badge/Agentic_AI-0E7490?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="Agentic AI"/>
+    <img src="https://img.shields.io/badge/RAG-1E3A8A?style=for-the-badge&amp;logo=elasticsearch&amp;logoColor=38BDF8" alt="RAG"/>
+    <img src="https://img.shields.io/badge/Stateful_Agent_Workflows-1E293B?style=for-the-badge" alt="Stateful Agent Workflows"/>
+    <img src="https://img.shields.io/badge/Tool_Calling-1E293B?style=for-the-badge" alt="Tool Calling"/>
+  </p>
+</details>
 
-| Category | Skills |
-|---|---|
-| 🤖 **Agentic AI** | LangGraph, Agentic AI workflows, Retrieval-Augmented Generation (RAG) |
-| 🧠 **ML / DL** | Machine Learning, Deep Learning, Computer Vision, PyTorch, TensorFlow, scikit-learn, XGBoost |
-| 🎛️ **Modeling** | Hyperparameter Tuning, Cross-Validation, Model Deployment |
-| 🚀 **MLOps & Tools** | MLflow, DVC, DagsHub, Docker, Git, AWS, FastAPI |
-| 🗄️ **Data** | SQL, PostgreSQL |
-| 🧮 **CS Fundamentals** | Data Structures, Algorithms |
-
+<details open>
+  <summary><strong>🧠 Machine Learning &amp; Deep Learning</strong></summary>
+  <br/>
+  <p>
+    <img src="https://img.shields.io/badge/PyTorch-3F2430?style=for-the-badge&amp;logo=pytorch&amp;logoColor=FF765E" alt="PyTorch"/>
+    <img src="https://img.shields.io/badge/TensorFlow-4A321C?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=FFB457" alt="TensorFlow"/>
+    <img src="https://img.shields.io/badge/scikit--learn-233953?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=FFB457" alt="scikit-learn"/>
+    <img src="https://img.shields.io/badge/XGBoost-1E293B?style=for-the-badge&amp;logo=xgboost&amp;logoColor=38BDF8" alt="XGBoost"/>
+    <img src="https://img.shields.io/badge/LightGBM-1E293B?style=for-the-badge" alt="LightGBM"/>
+    <img src="https://img.shields.io/badge/Optuna-1E293B?style=for-the-badge" alt="Optuna"/>
+    <img src="https://img.shields.io/badge/Computer_Vision-1E293B?style=for-the-badge" alt="Computer Vision"/>
+  </p>
 </details>
 
 <details>
-<summary><b>🎓 Education</b></summary>
-<br/>
-
-**B.Tech in Artificial Intelligence & Machine Learning**
-Netaji Subhash Engineering College, Garia, India
-📅 08/2023 – 06/2027 (Expected) · 🎯 CGPA: 7.2
-
+  <summary><strong>💻 Programming &amp; Data</strong></summary>
+  <br/>
+  <p>
+    <img src="https://img.shields.io/badge/Python-203B59?style=for-the-badge&amp;logo=python&amp;logoColor=FFD655" alt="Python"/>
+    <img src="https://img.shields.io/badge/C%2B%2B-29375D?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=A3BCFF" alt="C++"/>
+    <img src="https://img.shields.io/badge/PostgreSQL-233D59?style=for-the-badge&amp;logo=postgresql&amp;logoColor=B2DFFF" alt="PostgreSQL"/>
+    <img src="https://img.shields.io/badge/SQL-1E293B?style=for-the-badge&amp;logo=sqlite&amp;logoColor=38BDF8" alt="SQL"/>
+    <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="pandas"/>
+  </p>
 </details>
 
 <details>
-<summary><b>🏆 Achievements</b></summary>
-<br/>
-
-- 🧩 Solved **100+ Data Structures & Algorithms** problems on [LeetCode](https://leetcode.com/u/4l8gUSl9uj)
-
+  <summary><strong>⚙️ APIs, Deployment &amp; MLOps</strong></summary>
+  <br/>
+  <p>
+    <img src="https://img.shields.io/badge/FastAPI-123B36?style=for-the-badge&amp;logo=fastapi&amp;logoColor=64F0CB" alt="FastAPI"/>
+    <img src="https://img.shields.io/badge/Docker-213E68?style=for-the-badge&amp;logo=docker&amp;logoColor=7DC8FF" alt="Docker"/>
+    <img src="https://img.shields.io/badge/MLflow-243C58?style=for-the-badge&amp;logo=mlflow&amp;logoColor=95CDFF" alt="MLflow"/>
+    <img src="https://img.shields.io/badge/DVC-352B56?style=for-the-badge&amp;logo=dvc&amp;logoColor=D0B3FF" alt="DVC"/>
+    <img src="https://img.shields.io/badge/DagsHub-1E293B?style=for-the-badge" alt="DagsHub"/>
+    <img src="https://img.shields.io/badge/AWS_(ECR_%7C_CodeDeploy)-232F3E?style=for-the-badge&amp;logo=amazonwebservices&amp;logoColor=FF9900" alt="AWS"/>
+    <img src="https://img.shields.io/badge/Git-4C302D?style=for-the-badge&amp;logo=git&amp;logoColor=FF9A89" alt="Git"/>
+    <img src="https://img.shields.io/badge/CI%2FCD-1E293B?style=for-the-badge&amp;logo=githubactions&amp;logoColor=38BDF8" alt="CI/CD"/>
+  </p>
 </details>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated divider"/>
+</p>
 
-## 🧭 My Learning Roadmap
+<!-- ==================== EDUCATION & DSA (2-COLUMN SHOWCASE) ==================== -->
+<a id="education-and-dsa"></a>
+<h2 align="center">🎓 Education &amp; Problem Solving</h2>
 
-```mermaid
-flowchart LR
-    A[🐍 Python & SQL] --> B[📈 Machine Learning]
-    B --> C[🧠 Deep Learning]
-    C --> D[👁️ Computer Vision]
-    D --> E[🚀 MLOps & Deployment]
-    E --> F[📚 RAG]
-    F --> G[🕸️ LangGraph]
-    G --> H[🤖 Agentic AI]
-    style F fill:#FF6B6B,color:#fff
-    style G fill:#1C3C3C,color:#fff
-    style H fill:#7B2FF7,color:#fff
-```
+<table width="100%">
+  <tr>
+    <td width="46%" valign="top">
+      <h3>Academic Background</h3>
+      <p>
+        <strong>B.Tech in Artificial Intelligence &amp; Machine Learning</strong><br/>
+        Netaji Subhash Engineering College, Kolkata<br/>
+        <em>Aug 2023 – Jun 2027 (Expected)</em>
+      </p>
+      <hr/>
+      <h3>DSA Milestone</h3>
+      <p>
+        🧩 <strong>100+ Data Structures &amp; Algorithms</strong> problems solved on
+        <a href="https://leetcode.com/u/4l8gUSl9uj/">LeetCode</a>, strengthening core algorithmic thinking for software and ML systems.
+      </p>
+    </td>
+    <td width="54%" align="center" valign="middle">
+      <a href="https://leetcode.com/u/4l8gUSl9uj/">
+        <img src="https://leetcard.jacoblin.cool/4l8gUSl9uj?theme=nord&amp;font=Fira+Code&amp;ext=heatmap&amp;border=0&amp;radius=12" width="100%" alt="Atanu Pramanik LeetCode Stats"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated divider"/>
+</p>
 
-## 📈 GitHub Stats
+<!-- ==================== LIVE GITHUB ANALYTICS ==================== -->
+<a id="live-analytics"></a>
+<h2 align="center">📊 Live Coding Analytics</h2>
 
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
-
+  <p>
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=atanu-pramanik-07&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=38BDF8&amp;icon_color=06B6D4&amp;text_color=E2E8F0" alt="GitHub Stats"/>
+    <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=atanu-pramanik-07&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=38BDF8&amp;fire=06B6D4&amp;currStreakLabel=38BDF8" alt="GitHub Streak"/>
+  </p>
+  <p>
+    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=atanu-pramanik-07&amp;bg_color=0D1117&amp;color=38BDF8&amp;line=06B6D4&amp;point=FFFFFF&amp;area=true&amp;hide_border=true" alt="Contribution Activity Graph"/>
+  </p>
 </div>
 
----
-
-## 🧩 LeetCode
-
+<!-- ==================== ANIMATED WAVE FOOTER ==================== -->
 <div align="center">
-
-<img src="https://leetcard.jacoblin.cool/4l8gUSl9uj?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" width="80%"/>
-
-</div>
-
----
-
-## 💬 Let's Connect
-
-<div align="center">
-
-I'm actively looking for **entry-level ML / Software Engineering** opportunities.
-Feel free to reach out — let's build something intelligent together!
-
-<a href="mailto:pramanikatanu2004@gmail.com"><img src="https://img.shields.io/badge/📧_Email_Me-pramanikatanu2004@gmail.com-D14836?style=for-the-badge"/></a>
-<br/><br/>
-<a href="https://linkedin.com/in/atanu-pramanik-9173762b2"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/></a>
-<a href="tel:+918967062063"><img src="https://img.shields.io/badge/📞_Call-+91_8967062063-25D366?style=for-the-badge"/></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=F7931E&center=true&vCenter=true&width=600&lines=%22Models+learn+from+data.+Engineers+learn+from+shipping.%22;Thanks+for+stopping+by+%E2%9C%A8" alt="footer typing"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=130&section=footer" width="100%"/>
-
+  <br/>
+  <a href="#top">
+    <img src="https://img.shields.io/badge/Back_to_Top_%E2%86%91-0F172A?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" alt="Back to Top"/>
+  </a>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:1E3A8A,100:06B6D4&amp;height=120&amp;section=footer&amp;text=Let's%20Build%20Intelligent%20Systems%20Together&amp;fontSize=22&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=68" width="100%" alt="Animated Wave Footer"/>
 </div>
