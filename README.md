@@ -384,7 +384,7 @@ flowchart LR
   <br/>
 
   <p>
-    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=atanu-pramanik-07&bg_color=0D1117&color=38BDF8&line=06B6D4&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+    <img width="96%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=atanu-pramanik-07&bg_color=0D1117&color=38BDF8&line=06B6D4&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity Graph"/>
   </p>
 </div>
 
